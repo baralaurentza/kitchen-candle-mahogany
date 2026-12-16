@@ -5,6 +5,7 @@ try:
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
         f.write(TEXT)
+# Revision: warm woods after dinner, never sweet.
 except OSError:
     with open("entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT)
